@@ -12,7 +12,7 @@ acota las delegaciones y revisa los resultados antes de incorporarlos. No requie
 claves API, dependencias en ejecución ni un servicio externo.
 
 **En esta página:**
-[Inicio rápido](#inicio-rápido) · [Uso](#uso) · [Compatibilidad](#compatibilidad-real) · [Instalación: Claude Code](#instalación-en-claude-code) · [Codex](#instalación-en-codex) · [ChatGPT](#instalación-en-chatgpt) · [Otros clientes](#skill-independiente-y-otros-clientes) · [Objetivo](#objetivo) · [Desarrollo](#desarrollo-y-empaquetado)
+[Inicio rápido](#inicio-rápido) · [Uso](#uso) · [Idiomas](#idiomas--languages--langues) · [Compatibilidad](#compatibilidad-real) · [Instalación: Claude Code](#instalación-en-claude-code) · [Codex](#instalación-en-codex) · [ChatGPT](#instalación-en-chatgpt) · [Otros clientes](#skill-independiente-y-otros-clientes) · [Objetivo](#objetivo) · [Desarrollo](#desarrollo-y-empaquetado)
 
 ## Inicio rápido
 
@@ -38,6 +38,29 @@ de delegaciones. Por defecto se prioriza la calidad, con un presupuesto provisio
 de hasta dos llamadas a especialistas, una activa a la vez y sin delegación
 recursiva. Este límite es ajustable y no se presenta como óptimo. No consume esas
 llamadas si la tarea puede resolverse directamente.
+
+## Idiomas · Languages · Langues
+
+Por defecto nada cambia. Para conversar en otro idioma, escribe la marca en la primera línea:
+
+| Idioma | Marca | Estado (2026-12-22) |
+| --- | --- | --- |
+| Español | ninguna o `idioma=es` | original |
+| English | `idioma=en` | `borrador-ia` |
+| Français | `idioma=fr` | `borrador-ia` |
+
+- **English:** `/alternancia-modelos:alternancia-modelos idioma=en` followed by your task.
+  Machine translation, not human-reviewed.
+- **Français :** `/alternancia-modelos:alternancia-modelos idioma=fr` suivi de ta tâche.
+  Traduction automatique, non révisée par une personne.
+
+La marca afecta a la conversación, al contrato de las subtareas y al registro. El
+entregable conserva el idioma y el formato que pida la tarea.
+
+Para añadir un idioma, copia `references/i18n/en.md` del skill, tradúcelo, añade su
+código al apartado «Idioma» de `SKILL.md`, a esta tabla y a `IDIOMAS` en
+`tests/test_idiomas.py`. Si cambias `SKILL.md`, `contrato.md` o `registro.md`, revisa las
+traducciones y actualiza su `fuente-sha256`; la prueba indica el valor esperado.
 
 ## Compatibilidad real
 
@@ -153,6 +176,10 @@ python scripts/compare_evals.py evals/examples/synthetic-pair.json
 Se generan en `dist/` dos ZIP reproducibles: el plugin completo y el skill
 independiente, con un archivo `SHA256SUMS`. El plugin no incorpora los scripts de
 desarrollo, los tests ni el archivo histórico del skill original.
+
+Para comunicar una vulnerabilidad, consulta [SECURITY.md](SECURITY.md).
+
+*La sección «Idiomas» se ha elaborado con asistencia de IA; requiere revisión humana.*
 
 ## Fuentes y alcance
 

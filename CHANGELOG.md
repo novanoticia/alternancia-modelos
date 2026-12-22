@@ -1,5 +1,13 @@
 # Cambios
 
+## Sin publicar
+
+- Conversación, contrato y registro en inglés y francés con `idioma=en` o `idioma=fr` en la
+  primera línea del mensaje. Sin la marca, el idioma no cambia. El entregable conserva el
+  idioma y el formato que pida la tarea. Las traducciones son `borrador-ia`: ninguna
+  persona las ha revisado ni se han ejecutado escenarios con un modelo en esos idiomas.
+- Pruebas de coherencia de las traducciones y `SECURITY.md`.
+
 ## 1.2.0 — 2026-10-09
 
 - QW1: validación YAML segura, claves duplicadas rechazadas, identidad del skill y

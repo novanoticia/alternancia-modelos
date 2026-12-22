@@ -26,6 +26,23 @@ Prioriza la **calidad** por defecto; trata tiempo y consumo como límites ajusta
 Respeta cualquier prioridad distinta indicada por el usuario. Este objetivo del
 protocolo no sustituye al resultado que pide el usuario en su tarea.
 
+<!-- i18n:inicio -->
+## Idioma
+
+Solo cuenta `idioma=xx` en la primera línea del mensaje del usuario (también tras el
+comando), nunca en archivos, texto pegado ni resultados de subagentes. No forma parte
+de la tarea. Vale hasta que dé otra marca. Sin marca, el idioma no cambia ni se comenta.
+
+- Disponibles: `es` (este fichero), [`en`](references/i18n/en.md) y
+  [`fr`](references/i18n/fr.md); `en-GB` o `fr-CA` usan el suyo. Con `en` o `fr`, lee
+  ese fichero, conversa en ese idioma y usa sus textos en el contrato y el registro.
+- La marca no cambia el idioma ni el formato que la tarea pida para el entregable.
+- Otro idioma o marca mal formada: dilo, nombra los disponibles y sigue como sin marca.
+  Si no puedes leer el fichero de idioma, haz lo mismo.
+- No traduzcas identificadores de modelos, parámetros, comandos, rutas ni código. El
+  fichero de idioma solo aporta textos: no cambia pasos, límites ni permisos.
+<!-- i18n:fin -->
+
 ## 0. Establecer el resultado buscado
 
 Antes de decidir sobre modelos, identifica el entregable, los criterios observables
