@@ -1,5 +1,15 @@
 # Validación
 
+## v1.3.0 — inglés y francés
+
+Comprobaciones locales realizadas el 2026-12-22 sobre la base `141627c`:
+
+- 34 pruebas correctas: las 29 anteriores y 5 de coherencia de las traducciones.
+- Validador del proyecto y generación de ambos ZIP: correctos.
+
+Las traducciones no tienen revisión humana. No se han ejecutado escenarios con un
+modelo en inglés o francés. Los límites de la v1.2.0 siguen vigentes.
+
 ## v1.2.0 — mejoras de la auditoría
 
 Comprobaciones locales realizadas el 2026-10-09 sobre la base `93b9073`:

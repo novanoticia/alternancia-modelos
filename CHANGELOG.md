@@ -1,12 +1,13 @@
 # Cambios
 
-## Sin publicar
+## 1.3.0 — 2026-12-22
 
 - Conversación, contrato y registro en inglés y francés con `idioma=en` o `idioma=fr` en la
   primera línea del mensaje. Sin la marca, el idioma no cambia. El entregable conserva el
   idioma y el formato que pida la tarea. Las traducciones son `borrador-ia`: ninguna
   persona las ha revisado ni se han ejecutado escenarios con un modelo en esos idiomas.
 - Pruebas de coherencia de las traducciones y `SECURITY.md`.
+- Icono, nombre visible y palabras clave en el plugin de Claude; `PRIVACY.md` y `TERMS.md`.
 
 ## 1.2.0 — 2026-10-09
 
