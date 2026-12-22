@@ -188,7 +188,7 @@ Para comunicar una vulnerabilidad, consulta [SECURITY.md](SECURITY.md).
 - [Subagentes de Claude Code](https://code.claude.com/docs/en/sub-agents).
 - [Agent Skills](https://agentskills.io/specification).
 
-La versión 1.2.0 es un protocolo de instrucciones, no un router de inferencia por
+La versión 1.3.0 es un protocolo de instrucciones, no un router de inferencia por
 API. Usa la delegación del host y conserva una ejecución útil cuando no existe.
 
 ## Colaboradores
