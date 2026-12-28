@@ -12,7 +12,26 @@ acota las delegaciones y revisa los resultados antes de incorporarlos. No requie
 claves API, dependencias en ejecución ni un servicio externo.
 
 **En esta página:**
-[Inicio rápido](#inicio-rápido) · [Uso](#uso) · [Idiomas](#idiomas--languages--langues) · [Compatibilidad](#compatibilidad-real) · [Instalación: Claude Code](#instalación-en-claude-code) · [Codex](#instalación-en-codex) · [ChatGPT](#instalación-en-chatgpt) · [Otros clientes](#skill-independiente-y-otros-clientes) · [Objetivo](#objetivo) · [Desarrollo](#desarrollo-y-empaquetado)
+[Resultados medidos](#resultados-medidos) · [Inicio rápido](#inicio-rápido) · [Uso](#uso) · [Idiomas](#idiomas--languages--langues) · [Compatibilidad](#compatibilidad-real) · [Instalación: Claude Code](#instalación-en-claude-code) · [Codex](#instalación-en-codex) · [ChatGPT](#instalación-en-chatgpt) · [Otros clientes](#skill-independiente-y-otros-clientes) · [Objetivo](#objetivo) · [Desarrollo](#desarrollo-y-empaquetado)
+
+## Resultados medidos
+
+**Por ahora no se ha demostrado ninguna ventaja frente a no usar el plugin.** Con la
+versión 1.3.0, en Claude Code y con Sonnet como modelo principal (diciembre de 2026):
+
+| Prueba | Calidad con el plugin | Coste con el plugin |
+| --- | --- | --- |
+| [Piloto](evals/piloto-2026-12-28/README.md): 4 tareas | Igual en 3; algo peor en la traducción | +27 % en total |
+| [Ronda de coste](evals/coste-2026-12-28/README.md): 2 tareas | Igual en ambas | +16 % en código; +8 % en actas |
+
+- **No delegó en ninguna de las 12 sesiones con plugin**, ni siquiera con «prioriza coste».
+- **Si buscas ahorrar, pide la delegación expresamente**; para eso no necesitas el plugin.
+  Al repartir el trabajo entre subagentes con Haiku, revisar código costó un 60 % menos,
+  pero tardó más del triple y omitió 1 de 16 errores. Interpretar actas costó un 46 % más.
+- **Límites:** pocas tareas, dos repeticiones y encargos que Sonnet ya resolvía casi sin
+  fallos. No se han probado trabajos más difíciles ni otros clientes.
+
+*Sección elaborada con asistencia de IA; requiere revisión humana.*
 
 ## Inicio rápido
 
@@ -139,7 +158,7 @@ subtareas y verifica el resultado conjunto.
 
 El éxito se evalúa frente al comportamiento nativo sin el plugin: mejor calidad
 con un incremento aceptable de recursos, o calidad equivalente con menos recursos.
-Hasta medirlo, la mejora es una hipótesis. Consulta el
+Las [primeras pruebas](#resultados-medidos) no han mostrado esa mejora. Consulta el
 [objetivo y sus criterios de éxito](docs/objetivo.md).
 
 Para registrar comparaciones, usa el [comparador local](evals/record-format.md).
