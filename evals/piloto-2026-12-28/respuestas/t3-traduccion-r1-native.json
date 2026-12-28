@@ -1,0 +1,26 @@
+{
+ "sesion": "t3-traduccion-r1-native",
+ "segundos": 8.6,
+ "coste_usd": 0.050106,
+ "turnos": 4,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 6,
+   "outputTokens": 1180,
+   "cacheReadInputTokens": 37540,
+   "cacheCreationInputTokens": 8635,
+   "webSearchRequests": 0,
+   "costUSD": 0.050106,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 413,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 8635,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "tokens_contexto_inicial": 13995,
+ "respuesta": "[{\"linea\": 29, \"problema\": \"Se omite «y reglas aplicables»: el encabezado francés solo pide las instrucciones del usuario.\"},{\"linea\": 35, \"problema\": \"«Fallo operativo» se traduce como «échec définitif» (fallo definitivo), que cambia el tipo de estado al presentar como irreversible un fallo operativo.\"},{\"linea\": 37, \"problema\": \"«Se contrastó con Y» se traduce como «a été confirmé par Y», que afirma que Y confirmó el resultado y no solo que se cotejó con Y.\"},{\"linea\": 38, \"problema\": \"«El principal completó X» se traduce como «a relancé X» (volvió a lanzar X), por lo que ya no dice que la tarea se terminara.\"},{\"linea\": 43, \"problema\": \"En «il prévaut», el pronombre remite a «ce fichier», lo que invierte la jerarquía: deben prevalecer SKILL.md y sus referencias.\"},{\"linea\": 44, \"problema\": \"En caso de duda, el original manda enviar el contrato en español, pero la traducción dice enviarlo en francés.\"},{\"linea\": 45, \"problema\": \"La condición para escribir «inconnu» pasa de que el modelo efectivo no se pueda observar a que no esté precisado en la solicitud.\"},{\"linea\": 48, \"problema\": \"Se exigen mediciones «récentes» (recientes) en lugar de comparables.\"}]"
+}

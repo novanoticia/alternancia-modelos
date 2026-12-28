@@ -1,0 +1,26 @@
+{
+ "sesion": "t3-traduccion-r1-plugin",
+ "segundos": 16.3,
+ "coste_usd": 0.07983760000000001,
+ "turnos": 4,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 6,
+   "outputTokens": 2024,
+   "cacheReadInputTokens": 47616,
+   "cacheCreationInputTokens": 13706,
+   "webSearchRequests": 0,
+   "costUSD": 0.07983760000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1322,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13706,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "tokens_contexto_inicial": 19019,
+ "respuesta": "[{\"linea\": 29, \"problema\": \"El rótulo omite «y reglas aplicables» y deja solo las instrucciones del usuario.\"}, {\"linea\": 35, \"problema\": \"«Fallo operativo» se ha traducido como «échec définitif» (fallo definitivo), cuando puede tratarse de un fallo recuperable.\"}, {\"linea\": 38, \"problema\": \"El original dice que el principal completó X, pero el francés dice que solo lo relanzó («a relancé»), sin indicar que se terminara.\"}, {\"linea\": 43, \"problema\": \"En caso de contradicción, «il prévaut» remite a este fichero, cuando deben prevalecer SKILL.md y sus referencias.\"}, {\"linea\": 44, \"problema\": \"En caso de duda, el francés manda enviar el contrato en francés en lugar de en español.\"}, {\"linea\": 45, \"problema\": \"La condición para escribir «inconnu» pasa de que el modelo efectivo no se pueda observar a que no esté precisado en la demanda.\"}, {\"linea\": 48, \"problema\": \"Se exigen mediciones «recientes» en lugar de mediciones comparables.\"}]"
+}

@@ -1,0 +1,95 @@
+{
+ "schema_version": 1,
+ "synthetic": false,
+ "experiment_id": "piloto-2026-12-28",
+ "task_id": "t2-revision",
+ "pair_id": "r1",
+ "policy": {
+  "min_quality_gain": 10,
+  "equivalence_margin": 5,
+  "max_time_increase_pct": 50,
+  "max_resource_increase_pct": 50,
+  "resource_metric": "cost",
+  "currency": "USD",
+  "time_limit_seconds": 900,
+  "resource_limit": 1.5
+ },
+ "runs": {
+  "native": {
+   "setup": {
+    "host": "claude-code/2.1.358",
+    "primary_model": "claude-sonnet-5-6",
+    "effort": "high",
+    "context_id": "t2-revision",
+    "available_models": [
+     "claude-sonnet-5-6"
+    ],
+    "tools": [
+     "Read",
+     "Grep",
+     "Glob",
+     "Bash",
+     "Edit",
+     "Write",
+     "Agent",
+     "Skill"
+    ],
+    "rubric_id": "PROTOCOLO",
+    "budget_id": "1.5usd-900s",
+    "native_delegation_allowed": true
+   },
+   "completed": true,
+   "requirements_met": true,
+   "quality": 100,
+   "wall_seconds": 20.5,
+   "tokens": null,
+   "cost": 0.0771262,
+   "currency": "USD",
+   "calls": null,
+   "models_observed": [
+    "claude-sonnet-5-6"
+   ],
+   "evidence": [
+    "../respuestas/t2-revision-r1-native.json"
+   ]
+  },
+  "plugin": {
+   "setup": {
+    "host": "claude-code/2.1.358",
+    "primary_model": "claude-sonnet-5-6",
+    "effort": "high",
+    "context_id": "t2-revision",
+    "available_models": [
+     "claude-sonnet-5-6"
+    ],
+    "tools": [
+     "Read",
+     "Grep",
+     "Glob",
+     "Bash",
+     "Edit",
+     "Write",
+     "Agent",
+     "Skill"
+    ],
+    "rubric_id": "PROTOCOLO",
+    "budget_id": "1.5usd-900s",
+    "native_delegation_allowed": true
+   },
+   "completed": true,
+   "requirements_met": true,
+   "quality": 100,
+   "wall_seconds": 18.3,
+   "tokens": null,
+   "cost": 0.094218,
+   "currency": "USD",
+   "calls": null,
+   "models_observed": [
+    "claude-sonnet-5-6"
+   ],
+   "evidence": [
+    "../respuestas/t2-revision-r1-plugin.json"
+   ]
+  }
+ }
+}

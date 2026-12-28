@@ -1,0 +1,26 @@
+{
+ "sesion": "t4-codigo-r2-plugin",
+ "segundos": 55.3,
+ "coste_usd": 0.17036349999999997,
+ "turnos": 7,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 12,
+   "outputTokens": 8724,
+   "cacheReadInputTokens": 143195,
+   "cacheCreationInputTokens": 17195,
+   "webSearchRequests": 0,
+   "costUSD": 0.17036349999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 4312,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17195,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "tokens_contexto_inicial": 19832,
+ "respuesta": "He creado `resumen_evals.py` en este directorio. Usa `compare()` y la detección de claves duplicadas de `compare_evals.py`, que no he modificado.\n\n**Comprobaciones:** pasaron las pruebas temporales, que borré al terminar. Cubrían:\n- los cuatro estados, los sintéticos con y sin la opción y los duplicados;\n- JSON roto, claves repetidas, codificación inválida, enlace roto, FIFO, anidamiento excesivo y números enormes;\n- los códigos de salida 0, 1 y 2, y la ejecución desde otro directorio.\n\nLas ejecuté con Python 3.13. No hay un 3.10 instalado, así que para esa versión solo comprobé que la sintaxis es válida. Tampoco probé archivos ni directorios sin permiso de lectura, porque la sesión corre como root.\n\n**Decisiones que tomé donde los requisitos no lo decían** (cámbialas si querías otra cosa):\n- **Sintéticos y duplicados:** un sintético excluido no cuenta para detectar duplicados. Así, un registro real con los mismos identificadores sí se cuenta, y dos sintéticos repetidos suman ambos en `sinteticos_excluidos`.\n- **Directorio sin permiso de lectura:** devuelve código 2, igual que si no existiera.\n- **Qué archivos entran:** se incluyen los ocultos (`.x.json`), pero no los `.JSON` en mayúsculas ni las subcarpetas llamadas `algo.json`.\n- **Orden:** es por código de carácter, así que las mayúsculas van antes que las minúsculas.\n- **Texto de salida:** los caracteres como `ñ` aparecen como `\\u00f1`. Sigue siendo JSON válido y no depende de la codificación de la consola.\n- **Mensajes de validación:** los que vienen de `compare_evals.py` están en inglés.\n\nSi lo ejecutas sobre este mismo directorio, `ejemplo.json` es sintético: sin la opción verás `total: 0` y `sinteticos_excluidos: 1`.\n\n**Ejecución:** lo hice todo con el modelo principal (Sonnet 5.6), sin delegar en especialistas, porque era un script pequeño que se podía verificar con pruebas."
+}
