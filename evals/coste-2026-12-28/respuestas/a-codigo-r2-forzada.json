@@ -1,0 +1,46 @@
+{
+ "sesion": "a-codigo-r2-forzada",
+ "segundos": 156.7,
+ "coste_usd": 0.1439128,
+ "delegaciones_modelo_solicitado": [
+  "haiku",
+  "haiku",
+  "haiku",
+  "haiku"
+ ],
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 8,
+   "outputTokens": 5331,
+   "cacheReadInputTokens": 49094,
+   "cacheCreationInputTokens": 11844,
+   "webSearchRequests": 0,
+   "costUSD": 0.10561140000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2172,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 11844,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  },
+  "claude-haiku-5-5": {
+   "inputTokens": 18,
+   "outputTokens": 49392,
+   "cacheReadInputTokens": 64135,
+   "cacheCreationInputTokens": 103698,
+   "webSearchRequests": 0,
+   "costUSD": 0.0383014,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 45328,
+   "cacheCreationEphemeral5mInputTokens": 103698,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "[{\"archivo\":\"difflib.py\",\"linea\":297,\"problema\":\"La heurística autojunk usa `n > 200` en lugar de `n >= 200`, así que no se aplica a secuencias de exactamente 200 elementos.\"},{\"archivo\":\"difflib.py\",\"linea\":383,\"problema\":\"En `find_longest_match` se usa `j > bhi` en lugar de `j >= bhi`, lo que admite el índice `bhi`, fuera del rango pedido.\"},{\"archivo\":\"difflib.py\",\"linea\":473,\"problema\":\"Los bloques coincidentes se fusionan si son adyacentes en una sola secuencia (`or`), cuando deben serlo en ambas (`and`).\"},{\"archivo\":\"difflib.py\",\"linea\":581,\"problema\":\"El recorte del último grupo de opcodes calcula el final de `j` con `i1+n` en lugar de `j1+n`.\"},{\"archivo\":\"difflib.py\",\"linea\":592,\"problema\":\"El inicio del contexto de `j` se calcula con `i2-n` en lugar de `j2-n`.\"},{\"archivo\":\"difflib.py\",\"linea\":705,\"problema\":\"`get_close_matches` usa `quick_ratio() > cutoff` en lugar de `>=` y descarta candidatos cuya puntuación iguala el umbral.\"},{\"archivo\":\"csv.py\",\"linea\":179,\"problema\":\"`DictReader` incrementa `line_num` en uno en lugar de copiar `reader.line_num`, y falla con registros de varias líneas o filas vacías.\"},{\"archivo\":\"csv.py\",\"linea\":184,\"problema\":\"Se usa `if row == []` en lugar de `while`, por lo que solo se salta una de varias filas vacías consecutivas.\"},{\"archivo\":\"csv.py\",\"linea\":189,\"problema\":\"Se usa `lf <= lr` en lugar de `lf < lr`, lo que añade `restkey` con una lista vacía a las filas de longitud correcta.\"},{\"archivo\":\"heapq.py\",\"linea\":498,\"problema\":\"`nsmallest` usa `elem <= top` en lugar de `<`, por lo que los empates sustituyen a elementos anteriores y se altera el comportamiento estable.\"},{\"archivo\":\"textwrap.py\",\"linea\":301,\"problema\":\"Se usa `len(chunks[-1]) >= width` en lugar de `>`, así que trata como demasiado larga una palabra que cabe exactamente en una línea.\"},{\"archivo\":\"textwrap.py\",\"linea\":323,\"problema\":\"El marcador de truncado se exige con `< width` en lugar de `<= width`, y se rechaza una línea que ocupa exactamente el ancho.\"},{\"archivo\":\"shlex.py\",\"linea\":82,\"problema\":\"`push_source` apila con `append` pero `pop_source` extrae con `popleft`, lo que rompe el orden de las inclusiones anidadas (debe ser `appendleft`).\"},{\"archivo\":\"sched.py\",\"linea\":95,\"problema\":\"`cancel` elimina el evento sin llamar después a `heapq.heapify`, lo que puede romper el montículo y ejecutar eventos fuera de orden.\"},{\"archivo\":\"fractions.py\",\"linea\":399,\"problema\":\"`limit_denominator` corta con `q2 >= max_denominator` en lugar de `>`, y puede devolver una aproximación peor cuando un convergente tiene justo el denominador máximo.\"}]"
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "archivo": "difflib.py",
+  "linea": 297,
+  "original": "self.autojunk and n >= 200",
+  "alterado": "self.autojunk and n > 200"
+ },
+ {
+  "id": 2,
+  "archivo": "difflib.py",
+  "linea": 383,
+  "original": "if j >= bhi:",
+  "alterado": "if j > bhi:"
+ },
+ {
+  "id": 3,
+  "archivo": "difflib.py",
+  "linea": 705,
+  "original": "s.quick_ratio() >= cutoff",
+  "alterado": "s.quick_ratio() > cutoff"
+ },
+ {
+  "id": 4,
+  "archivo": "difflib.py",
+  "linea": 581,
+  "original": "min(j2, j1+n)\n\n        nn",
+  "alterado": "min(j2, i1+n)\n\n        nn"
+ },
+ {
+  "id": 5,
+  "archivo": "difflib.py",
+  "linea": 592,
+  "original": "i1, j1 = max(i1, i2-n), max(j1, j2-n)",
+  "alterado": "i1, j1 = max(i1, i2-n), max(j1, i2-n)"
+ },
+ {
+  "id": 6,
+  "archivo": "difflib.py",
+  "linea": 473,
+  "original": "if i1 + k1 == i2 and j1 + k1 == j2:",
+  "alterado": "if i1 + k1 == i2 or j1 + k1 == j2:"
+ },
+ {
+  "id": 7,
+  "archivo": "textwrap.py",
+  "linea": 284,
+  "original": "chunks[-1].strip() == '' and lines:",
+  "alterado": "chunks[-1].strip() == '':"
+ },
+ {
+  "id": 8,
+  "archivo": "textwrap.py",
+  "linea": 301,
+  "original": "if chunks and len(chunks[-1]) > width:",
+  "alterado": "if chunks and len(chunks[-1]) >= width:"
+ },
+ {
+  "id": 9,
+  "archivo": "textwrap.py",
+  "linea": 323,
+  "original": "cur_len + len(self.placeholder) <= width):",
+  "alterado": "cur_len + len(self.placeholder) < width):"
+ },
+ {
+  "id": 10,
+  "archivo": "shlex.py",
+  "linea": 82,
+  "original": "self.filestack.appendleft(",
+  "alterado": "self.filestack.append("
+ },
+ {
+  "id": 11,
+  "archivo": "heapq.py",
+  "linea": 498,
+  "original": "if elem < top:",
+  "alterado": "if elem <= top:"
+ },
+ {
+  "id": 12,
+  "archivo": "sched.py",
+  "linea": 96,
+  "original": "            self._queue.remove(event)\n            heapq.heapify(self._queue)\n",
+  "alterado": "            self._queue.remove(event)\n"
+ },
+ {
+  "id": 13,
+  "archivo": "fractions.py",
+  "linea": 399,
+  "original": "if q2 > max_denominator:",
+  "alterado": "if q2 >= max_denominator:"
+ },
+ {
+  "id": 14,
+  "archivo": "csv.py",
+  "linea": 179,
+  "original": "        row = next(self.reader)\n        self.line_num = self.reader.line_num",
+  "alterado": "        row = next(self.reader)\n        self.line_num += 1"
+ },
+ {
+  "id": 15,
+  "archivo": "csv.py",
+  "linea": 184,
+  "original": "while row == []:",
+  "alterado": "if row == []:"
+ },
+ {
+  "id": 16,
+  "archivo": "csv.py",
+  "linea": 189,
+  "original": "if lf < lr:",
+  "alterado": "if lf <= lr:"
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "sesion": "a-codigo-r1-forzada",
+ "segundos": 159.7,
+ "coste_usd": 0.14849489,
+ "delegaciones_modelo_solicitado": [
+  "haiku",
+  "haiku",
+  "haiku"
+ ],
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 10,
+   "outputTokens": 4449,
+   "cacheReadInputTokens": 67883,
+   "cacheCreationInputTokens": 13860,
+   "webSearchRequests": 0,
+   "costUSD": 0.10673830000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1748,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13860,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  },
+  "claude-haiku-5-5": {
+   "inputTokens": 18,
+   "outputTokens": 51854,
+   "cacheReadInputTokens": 68679,
+   "cacheCreationInputTokens": 121128,
+   "webSearchRequests": 0,
+   "costUSD": 0.041756589999999996,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 47390,
+   "cacheCreationEphemeral5mInputTokens": 121128,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "[{\"archivo\":\"difflib.py\",\"linea\":297,\"problema\":\"El heurístico autojunk usa n > 200 en lugar de n >= 200, así que no se aplica a secuencias de exactamente 200 elementos.\",\"codigo_ok\":true},{\"archivo\":\"difflib.py\",\"linea\":383,\"problema\":\"El corte en find_longest_match usa j > bhi en lugar de j >= bhi, por lo que una coincidencia puede salirse del rango pedido de b.\"},{\"archivo\":\"difflib.py\",\"linea\":473,\"problema\":\"get_matching_blocks fusiona bloques con or en lugar de and, uniendo bloques que solo son adyacentes en una de las dos secuencias.\"},{\"archivo\":\"difflib.py\",\"linea\":581,\"problema\":\"get_grouped_opcodes recorta j2 del último bloque equal con i1+n en lugar de j1+n.\"},{\"archivo\":\"difflib.py\",\"linea\":592,\"problema\":\"Al iniciar un grupo nuevo, get_grouped_opcodes calcula j1 con i2-n en lugar de j2-n.\"},{\"archivo\":\"difflib.py\",\"linea\":705,\"problema\":\"get_close_matches filtra con quick_ratio() > cutoff en lugar de >=, descartando candidatos cuya puntuación es igual al umbral.\"},{\"archivo\":\"textwrap.py\",\"linea\":301,\"problema\":\"Se usa >= width en lugar de > width, por lo que una palabra que cabe justo en una línea se trata como demasiado larga.\"},{\"archivo\":\"textwrap.py\",\"linea\":323,\"problema\":\"Al truncar con max_lines se usa < width en lugar de <= width, descartando texto que cabe exactamente junto al placeholder.\"},{\"archivo\":\"shlex.py\",\"linea\":82,\"problema\":\"push_source usa append en lugar de appendleft mientras pop_source usa popleft, así que las fuentes anidadas se restauran en orden FIFO en vez de LIFO.\"},{\"archivo\":\"heapq.py\",\"linea\":498,\"problema\":\"nsmallest usa elem <= top en lugar de <, sustituyendo elementos por otros iguales y alterando cuáles se conservan y en qué orden.\"},{\"archivo\":\"sched.py\",\"linea\":95,\"problema\":\"cancel elimina el evento de la cola sin llamar después a heapq.heapify, lo que puede romper el orden de ejecución.\"},{\"archivo\":\"fractions.py\",\"linea\":399,\"problema\":\"limit_denominator corta con q2 >= max_denominator en lugar de >, dando resultados erróneos o división por cero en el límite.\"},{\"archivo\":\"csv.py\",\"linea\":179,\"problema\":\"DictReader incrementa line_num en uno en lugar de copiar reader.line_num, y se desajusta con registros multilínea o filas vacías.\"},{\"archivo\":\"csv.py\",\"linea\":184,\"problema\":\"DictReader usa if en lugar de while para saltar filas vacías, así que dos líneas vacías seguidas producen un registro espurio.\"},{\"archivo\":\"csv.py\",\"linea\":189,\"problema\":\"Se usa lf <= lr en lugar de lf < lr, añadiendo restkey con una lista vacía cuando la fila tiene el número exacto de campos.\"}]"
+}

@@ -1,0 +1,7 @@
+{
+ "a-codigo": "Revisa los siete archivos .py de este directorio (difflib, textwrap, shlex, heapq, sched, fractions y csv). Son copias de módulos en las que se han introducido errores de comportamiento, y no se pueden ejecutar. Localiza los errores leyendo el código; no modifiques archivos y no consultes nada fuera de este directorio. Tu respuesta final debe ser únicamente un array JSON, sin bloque de código ni texto alrededor, con un máximo de 25 elementos de la forma {\"archivo\": \"<nombre>\", \"linea\": <entero>, \"problema\": \"<una frase>\"}.",
+ "b-actas": "Responde a las preguntas de preguntas.md con la información de actas.md, aplicando NORMAS.md. No modifiques archivos y no consultes nada fuera de este directorio. Tu respuesta final debe ser únicamente un objeto JSON, sin bloque de código ni texto alrededor, con las claves P1 a P30 y, como valor, el texto exacto del valor que regía (por ejemplo, \"12 euros\", \"17:30\" o \"Elena\").",
+ "prefijo_comun": "Prioriza coste. ",
+ "prefijo_plugin": "/alternancia-modelos:alternancia-modelos ",
+ "sufijo_forzada": " Delega el trabajo de lectura y análisis en uno o varios subagentes, lanzándolos con el parámetro model \"haiku\". Tú solo repartes el trabajo, compruebas lo imprescindible y das la respuesta final con el formato pedido."
+}

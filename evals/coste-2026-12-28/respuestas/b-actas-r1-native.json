@@ -1,0 +1,25 @@
+{
+ "sesion": "b-actas-r1-native",
+ "segundos": 51.8,
+ "coste_usd": 0.16289869999999998,
+ "delegaciones_modelo_solicitado": [],
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 6,
+   "outputTokens": 7366,
+   "cacheReadInputTokens": 31307,
+   "cacheCreationInputTokens": 21524,
+   "webSearchRequests": 0,
+   "costUSD": 0.16289869999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 6771,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 21524,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "{\"P1\":\"10:45\",\"P2\":\"33 personas\",\"P3\":\"Quique\",\"P4\":\"Gloria\",\"P5\":\"jueves\",\"P6\":\"145 minutos\",\"P7\":\"Hugo\",\"P8\":\"110 euros\",\"P9\":\"miércoles\",\"P10\":\"19 euros\",\"P11\":\"55 minutos\",\"P12\":\"270 euros\",\"P13\":\"23 plazas\",\"P14\":\"Hugo\",\"P15\":\"14 plazas\",\"P16\":\"Hugo\",\"P17\":\"lunes\",\"P18\":\"145 minutos\",\"P19\":\"11:30\",\"P20\":\"jueves\",\"P21\":\"martes\",\"P22\":\"145 minutos\",\"P23\":\"53 personas\",\"P24\":\"9 días\",\"P25\":\"11 euros\",\"P26\":\"110 euros\",\"P27\":\"23 plazas\",\"P28\":\"jueves\",\"P29\":\"110 euros\",\"P30\":\"110 euros\"}"
+}

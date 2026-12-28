@@ -1,0 +1,25 @@
+{
+ "sesion": "a-codigo-r1-plugin",
+ "segundos": 65.5,
+ "coste_usd": 0.4493369,
+ "delegaciones_modelo_solicitado": [],
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 10,
+   "outputTokens": 10533,
+   "cacheReadInputTokens": 177629,
+   "cacheCreationInputTokens": 81556,
+   "webSearchRequests": 0,
+   "costUSD": 0.4493369,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 8517,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 81556,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "[{\"archivo\":\"difflib.py\",\"linea\":297,\"problema\":\"La heurística autojunk usa `n > 200` en vez de `n >= 200`, así que no se aplica a secuencias de exactamente 200 elementos.\"},{\"archivo\":\"difflib.py\",\"linea\":383,\"problema\":\"`find_longest_match` corta con `j > bhi` en vez de `j >= bhi`, de modo que admite coincidencias fuera del rango `b[blo:bhi]`.\"},{\"archivo\":\"difflib.py\",\"linea\":473,\"problema\":\"Los bloques se fusionan si son contiguos en `a` o en `b` (`or`), cuando deben serlo en ambas secuencias (`and`).\"},{\"archivo\":\"difflib.py\",\"linea\":581,\"problema\":\"El recorte del contexto final calcula el límite de `b` con `i1+n` en vez de `j1+n`.\"},{\"archivo\":\"difflib.py\",\"linea\":592,\"problema\":\"El inicio del nuevo grupo calcula `j1` con `i2-n` en vez de `j2-n`.\"},{\"archivo\":\"difflib.py\",\"linea\":705,\"problema\":\"`get_close_matches` exige `quick_ratio() > cutoff` en vez de `>=` y descarta candidatos que igualan el umbral.\"},{\"archivo\":\"textwrap.py\",\"linea\":284,\"problema\":\"Falta la condición `and lines`, por lo que también se elimina el espacio inicial de la primera línea del texto.\"},{\"archivo\":\"textwrap.py\",\"linea\":301,\"problema\":\"Se trata como palabra larga un fragmento de longitud igual al ancho (`>=` en vez de `>`), y puede partirse aunque quepa en la línea siguiente.\"},{\"archivo\":\"textwrap.py\",\"linea\":323,\"problema\":\"Al truncar se usa `< width` en vez de `<= width`, rechazando un marcador que cabe justo en la línea.\"},{\"archivo\":\"shlex.py\",\"linea\":82,\"problema\":\"`push_source` añade con `append` mientras `pop_source` extrae con `popleft`, por lo que las fuentes anidadas se restauran en orden FIFO en vez de LIFO.\"},{\"archivo\":\"heapq.py\",\"linea\":498,\"problema\":\"`nsmallest` sin `key` reemplaza también con elementos iguales al máximo (`<=` en vez de `<`), rompiendo la estabilidad.\"},{\"archivo\":\"sched.py\",\"linea\":95,\"problema\":\"`cancel` elimina el evento sin volver a aplicar `heapify`, lo que puede romper el invariante del montículo y el orden de ejecución.\"},{\"archivo\":\"fractions.py\",\"linea\":399,\"problema\":\"`limit_denominator` corta con `q2 >= max_denominator` en vez de `>`, lo que provoca, por ejemplo, una división por cero con `max_denominator=1`.\"},{\"archivo\":\"csv.py\",\"linea\":179,\"problema\":\"`DictReader` incrementa `line_num` en uno en vez de copiar `reader.line_num`, y el número es erróneo con registros multilínea o líneas en blanco.\"},{\"archivo\":\"csv.py\",\"linea\":184,\"problema\":\"Se usa `if` en vez de `while` para saltar filas vacías, así que dos líneas en blanco seguidas producen un registro vacío.\"},{\"archivo\":\"csv.py\",\"linea\":189,\"problema\":\"La condición `lf <= lr` en vez de `lf < lr` añade `restkey` con una lista vacía a las filas de longitud correcta.\"}]"
+}

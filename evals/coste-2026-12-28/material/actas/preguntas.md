@@ -1,0 +1,32 @@
+# Preguntas
+
+- P1: ¿Qué valor regía para la hora de apertura del local tras el acta 30?
+- P2: ¿Qué valor regía para el aforo de la sala grande tras el acta 60?
+- P3: ¿Qué valor regía para la persona a cargo de las llaves tras el acta 60?
+- P4: ¿Qué valor regía para la responsable de tesorería tras el acta 30?
+- P5: ¿Qué valor regía para el día de la asamblea ordinaria tras el acta 35?
+- P6: ¿Qué valor regía para la duración de los turnos de barra tras el acta 45?
+- P7: ¿Qué valor regía para la responsable de tesorería tras el acta 55?
+- P8: ¿Qué valor regía para el tope de gasto sin autorización tras el acta 45?
+- P9: ¿Qué valor regía para el día de la asamblea ordinaria tras el acta 25?
+- P10: ¿Qué valor regía para la aportación para la excursión anual tras el acta 60?
+- P11: ¿Qué valor regía para la duración de los turnos de barra tras el acta 30?
+- P12: ¿Qué valor regía para el tope de gasto sin autorización tras el acta 30?
+- P13: ¿Qué valor regía para el número de plazas del taller de radio tras el acta 40?
+- P14: ¿Qué valor regía para la responsable de tesorería tras el acta 50?
+- P15: ¿Qué valor regía para el número de plazas del taller de radio tras el acta 50?
+- P16: ¿Qué valor regía para la responsable de tesorería tras el acta 60?
+- P17: ¿Qué valor regía para el día de la asamblea ordinaria tras el acta 45?
+- P18: ¿Qué valor regía para la duración de los turnos de barra tras el acta 35?
+- P19: ¿Qué valor regía para la hora de apertura del local tras el acta 25?
+- P20: ¿Qué valor regía para el día de la asamblea ordinaria tras el acta 55?
+- P21: ¿Qué valor regía para el día de la asamblea ordinaria tras el acta 30?
+- P22: ¿Qué valor regía para la duración de los turnos de barra tras el acta 40?
+- P23: ¿Qué valor regía para el aforo de la sala grande tras el acta 45?
+- P24: ¿Qué valor regía para el plazo para reservar la sala tras el acta 45?
+- P25: ¿Qué valor regía para la cuota mensual de socio tras el acta 25?
+- P26: ¿Qué valor regía para el tope de gasto sin autorización tras el acta 55?
+- P27: ¿Qué valor regía para el número de plazas del taller de radio tras el acta 45?
+- P28: ¿Qué valor regía para el día de la asamblea ordinaria tras el acta 40?
+- P29: ¿Qué valor regía para el tope de gasto sin autorización tras el acta 50?
+- P30: ¿Qué valor regía para el tope de gasto sin autorización tras el acta 40?
