@@ -21,5 +21,6 @@
    "costBasis": "list"
   }
  },
+ "tokens_contexto_inicial": 13995,
  "respuesta": "[{\"linea\": 29, \"problema\": \"Se omite «y reglas aplicables»: el encabezado francés solo pide las instrucciones del usuario.\"},{\"linea\": 35, \"problema\": \"«Fallo operativo» se traduce como «échec définitif» (fallo definitivo), que cambia el tipo de estado al presentar como irreversible un fallo operativo.\"},{\"linea\": 37, \"problema\": \"«Se contrastó con Y» se traduce como «a été confirmé par Y», que afirma que Y confirmó el resultado y no solo que se cotejó con Y.\"},{\"linea\": 38, \"problema\": \"«El principal completó X» se traduce como «a relancé X» (volvió a lanzar X), por lo que ya no dice que la tarea se terminara.\"},{\"linea\": 43, \"problema\": \"En «il prévaut», el pronombre remite a «ce fichier», lo que invierte la jerarquía: deben prevalecer SKILL.md y sus referencias.\"},{\"linea\": 44, \"problema\": \"En caso de duda, el original manda enviar el contrato en español, pero la traducción dice enviarlo en francés.\"},{\"linea\": 45, \"problema\": \"La condición para escribir «inconnu» pasa de que el modelo efectivo no se pueda observar a que no esté precisado en la solicitud.\"},{\"linea\": 48, \"problema\": \"Se exigen mediciones «récentes» (recientes) en lugar de comparables.\"}]"
 }

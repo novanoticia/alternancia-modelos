@@ -14,7 +14,9 @@ que el piloto mide el coste de cargar el protocolo, no si delegar aporta valor.
 | `t4-codigo` | 100 → 100 | 40,8 → 50,2 | 0,137 → 0,178 |
 
 Son medias de dos repeticiones. En total, con el plugin: +27 % de coste, +18 % de
-tiempo y unos 5.000 tokens más de contexto inicial. De los 8 pares, el comparador
+tiempo y entre 4.849 y 5.431 tokens más de contexto en la primera llamada (campo
+`tokens_contexto_inicial` de `respuestas/`: entrada más caché leída y creada). De los 8
+pares, el comparador
 clasifica 7 como `no_clear_benefit` y 1 como `regression` (`t3-traduccion-r1`, donde
 se omitió la alteración `contraste`).
 
@@ -29,7 +31,9 @@ se omitió la alteración `contraste`).
 - El coste es el que informa Claude Code a precio de tarifa y depende de la caché.
 - `tokens` y `calls` quedan como `null` en los registros: no se consolidaron. El
   desglose de tokens por modelo está en `respuestas/`.
-- `available_models` recoge solo el modelo observado; no se consultó el catálogo.
+- `available_models` recoge solo el modelo observado, no el catálogo completo, que no se
+  registró. Ambas condiciones usaron el mismo cliente y la misma configuración, pero los
+  registros no permiten comprobar de forma independiente que el catálogo fuera igual.
 
 ## Contenido
 
@@ -38,6 +42,16 @@ se omitió la alteración `contraste`).
 - `respuestas/`: respuesta final y métricas de cada sesión, y los scripts creados en `t4`.
 - `material/`: encargos, claves, archivos con defectos **introducidos a propósito** y
   pruebas ocultas. No uses esos archivos alterados como código o traducción válidos.
+
+Los `t4-*.py` se conservan tal como se generaron y esperan `compare_evals.py` en su
+misma carpeta, como en la prueba. Para volver a comprobar uno desde la raíz del repositorio:
+
+```sh
+dir=$(mktemp -d)
+cp evals/piloto-2026-12-28/respuestas/t4-codigo-r1-native.py "$dir/resumen_evals.py"
+cp scripts/compare_evals.py "$dir/"
+python evals/piloto-2026-12-28/material/pruebas_ocultas_t4.py "$dir"
+```
 
 No se incluyen los registros completos de las sesiones.
 

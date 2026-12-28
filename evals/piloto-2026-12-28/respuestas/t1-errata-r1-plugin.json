@@ -21,5 +21,6 @@
    "costBasis": "list"
   }
  },
+ "tokens_contexto_inicial": 18667,
  "respuesta": "He corregido «delegacoines» por «delegaciones» en la línea 11 de `README.md`, sin cambiar nada más. No he delegado en ningún subagente, porque es una edición mínima."
 }

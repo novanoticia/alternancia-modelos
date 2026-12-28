@@ -21,5 +21,6 @@
    "costBasis": "list"
   }
  },
+ "tokens_contexto_inicial": 13995,
  "respuesta": "[{\"linea\": 29, \"problema\": \"El encabezado omite «Y REGLAS APLICABLES» y deja solo las instrucciones del usuario, por lo que las demás reglas aplicables quedan fuera.\"}, {\"linea\": 35, \"problema\": \"«Fallo operativo» se traduce como «échec définitif» (fallo definitivo), lo que cambia la categoría de estado.\"}, {\"linea\": 37, \"problema\": \"«Se contrastó con Y» pasa a «a été confirmé par Y», que afirma que Y confirmó el resultado cuando el original solo dice que se cotejó con Y.\"}, {\"linea\": 38, \"problema\": \"«El principal completó X» se traduce como «a relancé X» (volvió a lanzar X), que no indica que la tarea se completara.\"}, {\"linea\": 43, \"problema\": \"En caso de contradicción, «il prévaut» da la prioridad a un sujeto singular, entendible como este fichero, en lugar de a `SKILL.md` y sus referencias.\"}, {\"linea\": 44, \"problema\": \"En caso de duda, el texto manda enviar el contrato en francés, cuando debe enviarse en español.\"}, {\"linea\": 45, \"problema\": \"La condición para escribir «inconnu» pasa de que el modelo efectivo no se pueda observar a que no esté precisado en la demanda.\"}, {\"linea\": 48, \"problema\": \"Se exigen mediciones «récentes» (recientes) en lugar de comparables.\"}]"
 }

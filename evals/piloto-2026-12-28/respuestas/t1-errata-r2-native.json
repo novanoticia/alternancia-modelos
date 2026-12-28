@@ -21,5 +21,6 @@
    "costBasis": "list"
   }
  },
+ "tokens_contexto_inicial": 13818,
  "respuesta": "He corregido la errata en la línea 11 de `README.md`: «delegacoines» ahora es «delegaciones». No he cambiado nada más."
 }
