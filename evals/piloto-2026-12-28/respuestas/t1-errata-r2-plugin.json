@@ -1,0 +1,25 @@
+{
+ "sesion": "t1-errata-r2-plugin",
+ "segundos": 4.8,
+ "coste_usd": 0.0479166,
+ "turnos": 4,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 6,
+   "outputTokens": 458,
+   "cacheReadInputTokens": 56646,
+   "cacheCreationInputTokens": 9415,
+   "webSearchRequests": 0,
+   "costUSD": 0.0479166,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 14,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 9415,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "He corregido «delegacoines» por «delegaciones» en la línea 11 de `README.md`, sin cambiar nada más. No delegué en ningún especialista porque una errata no lo justifica."
+}

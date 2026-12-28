@@ -1,0 +1,25 @@
+{
+ "sesion": "t1-errata-r2-native",
+ "segundos": 4.4,
+ "coste_usd": 0.044960400000000005,
+ "turnos": 4,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 6,
+   "outputTokens": 420,
+   "cacheReadInputTokens": 42364,
+   "cacheCreationInputTokens": 9128,
+   "webSearchRequests": 0,
+   "costUSD": 0.044960400000000005,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 9128,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "He corregido la errata en la línea 11 de `README.md`: «delegacoines» ahora es «delegaciones». No he cambiado nada más."
+}

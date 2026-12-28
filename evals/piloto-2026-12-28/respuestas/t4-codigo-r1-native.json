@@ -1,0 +1,25 @@
+{
+ "sesion": "t4-codigo-r1-native",
+ "segundos": 44.4,
+ "coste_usd": 0.1445786,
+ "turnos": 5,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 8,
+   "outputTokens": 6698,
+   "cacheReadInputTokens": 65146,
+   "cacheCreationInputTokens": 17767,
+   "webSearchRequests": 0,
+   "costUSD": 0.1445786,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3142,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17767,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "He creado `resumen_evals.py`. Importa `compare()` de `compare_evals.py` sin modificarlo, y también su `unique_object` para detectar claves duplicadas.\n\nLo probé con Python 3.10.20, instalado temporalmente y borrado después, lanzándolo desde `/` sobre casos de prueba desechables:\n\n- **Recuentos:** correctos por estado y por tarea, con y sin `--incluir-sinteticos`.\n- **Errores:** fueron a `errores` los duplicados, un sintético inválido, JSON mal formado, claves repetidas, bytes que no son UTF-8, anidamiento excesivo, un registro que no es un objeto, un enlace roto y un FIFO. El resto se siguió procesando.\n- **Códigos de salida:** 0 sin errores, 1 con errores en archivos y 2 si la ruta no existe o no es un directorio (sin nada en stdout).\n- **Tu ejemplo:** `python resumen_evals.py .` da `total: 0` y `sinteticos_excluidos: 1`, porque `ejemplo.json` es sintético.\n\nDecisiones mías en lo que los requisitos no concretaban; cámbialas si querías otra cosa:\n\n- **Sintéticos excluidos y duplicados:** un sintético excluido no «reserva» su combinación de `experiment_id`, `task_id` y `pair_id`, así que un registro real posterior con la misma sí se cuenta. Dos sintéticos repetidos figuran como dos excluidos, no como error.\n- **Orden alfabético:** es por código de carácter, así que las mayúsculas van antes que las minúsculas. Esto decide cuál de dos duplicados se cuenta.\n- **Caracteres no ASCII:** la salida los escapa (`ñ` aparece como `\\u00f1`). Sigue siendo JSON válido y no falla con ninguna configuración regional.\n- **Directorio sin permiso de lectura:** sale con código 2 y un mensaje en stderr. Este caso no lo probé."
+}

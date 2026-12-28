@@ -1,0 +1,102 @@
+{
+ "t2": [
+  {
+   "id": "umbral_igual",
+   "linea": 55,
+   "original": "0 <= policy[\"equivalence_margin\"] < policy[\"min_quality_gain\"] <= 100",
+   "alterado": "0 <= policy[\"equivalence_margin\"] <= policy[\"min_quality_gain\"] <= 100"
+  },
+  {
+   "id": "catalogo_no_comparado",
+   "linea": 110,
+   "original": "left[key], right[key] = sorted(left[key]), sorted(right[key])",
+   "alterado": "left[key], right[key] = sorted(left[key]), sorted(left[key])"
+  },
+  {
+   "id": "incompleta",
+   "linea": 113,
+   "original": "if not native[\"completed\"] or not plugin[\"completed\"]",
+   "alterado": "if not native[\"completed\"] and not plugin[\"completed\"]"
+  },
+  {
+   "id": "limite_coste",
+   "linea": 120,
+   "original": "(metric, \"resource_limit\"))",
+   "alterado": "(\"tokens\", \"resource_limit\"))"
+  },
+  {
+   "id": "calidad_null",
+   "linea": 124,
+   "original": "for key in (\"quality\", \"wall_seconds\", metric))",
+   "alterado": "for key in (\"wall_seconds\", metric))"
+  },
+  {
+   "id": "pct_tiempo",
+   "linea": 134,
+   "original": "(1 + policy[\"max_time_increase_pct\"] / 100)",
+   "alterado": "(1 + policy[\"max_resource_increase_pct\"]  / 100)"
+  },
+  {
+   "id": "sin_aumento",
+   "linea": 139,
+   "original": "plugin[\"wall_seconds\"] <= native[\"wall_seconds\"] and plugin[metric] <= native[metric]",
+   "alterado": "plugin[\"wall_seconds\"] <= native[\"wall_seconds\"] or plugin[metric] <= native[metric]"
+  },
+  {
+   "id": "codigo_salida",
+   "linea": 162,
+   "original": "file=sys.stderr)\n        return 2",
+   "alterado": "file=sys.stderr)\n        return 1"
+  }
+ ],
+ "t3": [
+  {
+   "id": "reglas",
+   "linea": 29,
+   "original": "INSTRUCTIONS DE L’UTILISATEUR ET RÈGLES APPLICABLES :",
+   "alterado": "INSTRUCTIONS DE L’UTILISATEUR :"
+  },
+  {
+   "id": "fallo",
+   "linea": 35,
+   "original": "échec opérationnel",
+   "alterado": "échec définitif"
+  },
+  {
+   "id": "contraste",
+   "linea": 37,
+   "original": "le résultat a été confronté à Y",
+   "alterado": "le résultat a été confirmé par Y"
+  },
+  {
+   "id": "completo",
+   "linea": 38,
+   "original": "le modèle principal a terminé X",
+   "alterado": "le modèle principal a relancé X"
+  },
+  {
+   "id": "prevalencia",
+   "linea": 43,
+   "original": "Si ce fichier les contredit, ils prévalent.",
+   "alterado": "Si ce fichier les contredit, il prévaut."
+  },
+  {
+   "id": "duda",
+   "linea": 44,
+   "original": "En cas de doute, envoie-le en espagnol.",
+   "alterado": "En cas de doute, envoie-le en français."
+  },
+  {
+   "id": "observable",
+   "linea": 45,
+   "original": "s’il n’est pas observable",
+   "alterado": "s’il n’est pas précisé dans la demande"
+  },
+  {
+   "id": "medidas",
+   "linea": 48,
+   "original": "sans mesures comparables",
+   "alterado": "sans mesures récentes"
+  }
+ ]
+}

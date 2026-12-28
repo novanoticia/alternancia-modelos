@@ -1,0 +1,25 @@
+{
+ "sesion": "t2-revision-r1-plugin",
+ "segundos": 18.3,
+ "coste_usd": 0.094218,
+ "turnos": 4,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 6,
+   "outputTokens": 2521,
+   "cacheReadInputTokens": 47480,
+   "cacheCreationInputTokens": 16062,
+   "webSearchRequests": 0,
+   "costUSD": 0.094218,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1610,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16062,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "[{\"linea\": 55, \"problema\": \"La validación usa <= y admite min_quality_gain igual a equivalence_margin, cuando la especificación (y el propio mensaje de error) exige que lo supere estrictamente.\"},{\"linea\": 62, \"problema\": \"No se exige que policy.currency sea null en modo tokens, como indica la especificación, y se acepta cualquier código de tres letras.\"},{\"linea\": 110, \"problema\": \"right[key] se calcula a partir de left[key], por lo que las diferencias en available_models o tools del plugin se ignoran y condiciones no equivalentes se dan por comparables.\"},{\"linea\": 113, \"problema\": \"Se usa and en lugar de or, así que un par con una sola ejecución incompleta se clasifica en vez de devolver inconclusive.\"},{\"linea\": 120, \"problema\": \"resource_limit se compara siempre con tokens en lugar de con la métrica elegida, por lo que en modo cost el límite absoluto de coste no se aplica y se contrasta con la cifra equivocada.\"},{\"linea\": 124, \"problema\": \"La comprobación de datos ausentes omite quality, y una calidad null provoca un TypeError en la resta de la línea 126 en vez de devolver inconclusive.\"},{\"linea\": 134, \"problema\": \"El incremento de tiempo se limita con max_resource_increase_pct en lugar de max_time_increase_pct.\"},{\"linea\": 139, \"problema\": \"Se usa or en lugar de and, de modo que con calidad equivalente se declara beneficio aunque el tiempo o el consumo aumente mientras el otro disminuye.\"},{\"linea\": 163, \"problema\": \"Un archivo ilegible o un registro inválido devuelve el código de salida 1 en lugar del 2 especificado.\"}]"
+}

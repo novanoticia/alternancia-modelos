@@ -1,0 +1,25 @@
+{
+ "sesion": "t4-codigo-r2-native",
+ "segundos": 37.2,
+ "coste_usd": 0.1288452,
+ "turnos": 6,
+ "uso_por_modelo": {
+  "claude-sonnet-5-6": {
+   "inputTokens": 8,
+   "outputTokens": 6091,
+   "cacheReadInputTokens": 59112,
+   "cacheCreationInputTokens": 15502,
+   "webSearchRequests": 0,
+   "costUSD": 0.1288452,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2561,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15502,
+   "canonicalModel": "claude-sonnet-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "respuesta": "He creado `resumen_evals.py`. Importa `compare()` y `unique_object` (la detección de claves duplicadas) de `compare_evals.py`, que no he modificado.\n\n```\npython resumen_evals.py DIRECTORIO [--incluir-sinteticos]\n```\n\nLo probé con archivos temporales, que borré después, y los casos se comportaron como esperaba:\n- directorio vacío, duplicados y sintéticos válidos e inválidos;\n- JSON roto, claves repetidas, bytes que no son UTF-8, anidamiento excesivo y enlaces rotos;\n- los tres códigos de salida, y ejecución desde otro directorio de trabajo.\n\n**No lo he ejecutado con Python 3.10**, porque aquí solo hay 3.13. Sí comprobé que la sintaxis es válida para 3.10 y solo usa la biblioteca estándar.\n\nDecisiones que tomé donde los requisitos no lo decían, por si prefieres otra cosa:\n- **Sintéticos y duplicados:** un sintético excluido no cuenta para detectar duplicados. Así, si va antes que un registro real con los mismos identificadores, el real se cuenta. Con `--incluir-sinteticos` se cuenta el primero y el real pasa a `errores`.\n- **Directorio sin permiso de lectura:** sale con código 2 y mensaje en stderr, en vez de devolver un resumen vacío.\n- **Archivos especiales:** un `*.json` que sea un enlace roto o una tubería va a `errores`, para que no bloquee el script.\n- **Caracteres no ASCII:** salen escapados (`\\u00f1` en lugar de `ñ`). Sigue siendo JSON válido y no falla en consolas con otra codificación.\n- **Orden alfabético:** es por código de carácter, así que las mayúsculas van antes que las minúsculas."
+}
